@@ -1,3 +1,6 @@
+# ODK-managed rules, do not modify
+# If you need to add your own ignore rules, you may do so below
+# the "End ODK-managed rules" marker at the end of this file.
 .DS_Store
 semantic.cache
 bin/
@@ -6,12 +9,34 @@ bin/
 *.tmp.obo
 *.tmp.owl
 *.tmp.json
+*-relation-graph.tsv.gz
+.template.db
+
+.github/token.txt
+
+/fovt.owl
+/fovt.obo
+/fovt.json
+/fovt.db
+/fovt-base.*
+/fovt-basic.*
+/fovt-full.*
+/fovt-simple.*
+/fovt-simple-non-classified.*
+/mappings/
+/patterns/
+/reports/
+/subsets/
+/bridges/
 
 src/ontology/mirror
 src/ontology/mirror/*
+src/ontology/reports/*
+!src/ontology/reports/release-diff.md
 src/ontology/fovt.owl
 src/ontology/fovt.obo
 src/ontology/fovt.json
+src/ontology/fovt.db
 src/ontology/fovt-base.*
 src/ontology/fovt-basic.*
 src/ontology/fovt-full.*
@@ -25,10 +50,16 @@ src/ontology/ontologyterms.txt
 src/ontology/simple_seed.txt
 src/ontology/patterns
 src/ontology/merged-fovt-edit.owl
+src/ontology/fovt-edit.properties
+src/ontology/bridges
 
 src/ontology/target/
 src/ontology/tmp/*
+!src/ontology/tmp/.gitkeep
 !src/ontology/tmp/README.md
+
+src/ontology/run.sh.conf
+src/ontology/run.sh.env
 
 src/ontology/imports/*_terms_combined.txt
 
@@ -36,14 +67,16 @@ src/patterns/data/**/*.ofn
 src/patterns/data/**/*.txt
 src/patterns/pattern_owl_seed.txt
 src/patterns/all_pattern_terms.txt
-.DS_Store
+
+# End of ODK-managed rules
+
+
+
+
+
+
 ~$Terms.xlsx
 terms/~$teethTerms.xlsx
 terms/~$skullTerms.xlsx
 terms/~$scapulaTerms.xlsx
 terms/~$talusTerms.xlsx
-.DS_Store
-.DS_Store
-.DS_Store
-.DS_Store
-.DS_Store
