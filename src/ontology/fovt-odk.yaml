@@ -2,13 +2,16 @@ id: fovt
 title: FuTRES Ontology of Vertebrate Traits
 github_org: futres
 repo: fovt
+git_main_branch: master
+workflows:
+  - qc
 import_group:
   products:
     - id: ro
     - id: bfo
     - id: pato
     - id: oba
-      use_base: True
+      use_variant: base
     - id: bspo
     - id: iao
     - id: bco
